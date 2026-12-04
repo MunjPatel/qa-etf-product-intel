@@ -1,0 +1,52 @@
+ticker,name,category,issuer,aum_b,wt_product,sharpe,adv_m,wt_adv_score
+MCHI,iShares MSCI China ETF,APAC_Thematic,BlackRock,7.0,False,-1.51,164.0,70
+KWEB,KraneShares CSI China Internet ETF,APAC_Thematic,KraneShares,4.0,False,-1.68,643.0,65
+INDA,iShares MSCI India ETF,APAC_Thematic,BlackRock,7.0,False,-0.48,347.8,75
+EPHE,iShares MSCI Philippines ETF,APAC_Thematic,BlackRock,0.2,False,-0.8,3.6,72
+HYG,iShares iBoxx $ HY Corporate ETF,Credit_HY,BlackRock,15.0,False,-1.37,3302.2,30
+JNK,SPDR Bloomberg HY Bond ETF,Credit_HY,State Street,7.0,False,-1.32,371.9,30
+LQD,iShares iBoxx $ IG Corporate ETF,Credit_IG,BlackRock,36.0,False,-1.38,3389.5,15
+AGG,iShares Core US Aggregate Bond ETF,Credit_IG,BlackRock,108.0,False,-1.4,939.4,15
+BND,Vanguard Total Bond Market ETF,Credit_IG,Vanguard,108.0,False,-1.44,663.0,15
+VCIT,Vanguard Intermed-Term Corp ETF,Credit_IG,Vanguard,42.0,False,-1.48,874.4,15
+IEMG,iShares Core MSCI EM ETF,EM,BlackRock,70.0,False,0.15,1075.3,65
+EEM,iShares MSCI Emerging Markets ETF,EM,BlackRock,20.0,False,0.17,1882.5,65
+VWO,Vanguard FTSE Emerging Markets ETF,EM,Vanguard,73.0,False,-0.16,559.0,65
+SCHE,Schwab Emerging Markets Equity ETF,EM,Schwab,10.0,False,-0.14,104.1,65
+ESGU,iShares MSCI USA ESG Optimized ETF,ESG,BlackRock,11.0,False,0.15,78.1,55
+ESGV,Vanguard ESG US Stock ETF,ESG,Vanguard,8.0,False,0.05,27.9,55
+CRBN,iShares MSCI ACWI Low Carbon ETF,ESG,BlackRock,1.0,False,0.11,2.3,55
+USMV,iShares MSCI USA Min Vol Factor,Factor,BlackRock,24.0,False,0.59,218.2,45
+QUAL,iShares MSCI USA Quality Factor ETF,Factor,BlackRock,36.0,False,0.31,319.9,55
+VLUE,iShares MSCI USA Value Factor ETF,Factor,BlackRock,7.0,False,1.52,172.5,50
+MTUM,iShares MSCI USA Momentum Factor,Factor,BlackRock,12.0,False,0.05,338.4,40
+VEA,Vanguard FTSE Dev. Markets ETF,Intl_Dev,Vanguard,120.0,False,0.38,945.2,70
+SCHF,Schwab International Equity ETF,Intl_Dev,Schwab,38.0,False,0.41,271.6,70
+EFA,iShares MSCI EAFE ETF,Intl_Dev,BlackRock,51.0,False,0.26,1678.9,70
+IDEV,iShares Core MSCI Intl Dev ETF,Intl_Dev,BlackRock,15.0,False,0.29,182.4,70
+IDV,iShares Intl Select Dividend ETF,Intl_Div,BlackRock,4.0,False,0.48,41.2,95
+DEM,WisdomTree EM High Dividend Fund,Intl_Div,WisdomTree,1.5,True,0.61,13.4,95
+DGRS,WisdomTree US SmCap Quality Div,Intl_Div,WisdomTree,0.4,True,0.74,1.6,95
+EPI,WisdomTree India Earnings Fund,Intl_Div,WisdomTree,2.0,True,-0.41,27.5,95
+NEAR,iShares Short Maturity Bond ETF,ShortDur,BlackRock,4.0,False,-2.5,34.5,10
+VCSH,Vanguard Short-Term Corp Bond ETF,ShortDur,Vanguard,40.0,False,-1.87,402.2,10
+ARKK,ARK Innovation ETF,Thematic,ARK,7.0,False,-0.44,553.8,35
+BOTZ,Global X Robotics & AI ETF,Thematic,Global X,2.5,False,-0.76,31.5,35
+ICLN,iShares Global Clean Energy ETF,Thematic,BlackRock,3.0,False,-0.46,103.6,40
+DRIV,Global X Autonomous & EV ETF,Thematic,Global X,1.0,False,-0.48,1.8,35
+VIG,Vanguard Dividend Appreciation ETF,US_Div,Vanguard,80.0,False,0.65,287.7,90
+DVY,iShares Select Dividend ETF,US_Div,BlackRock,20.0,False,1.07,64.7,90
+DLN,WisdomTree US LargeCap Dividend,US_Div,WisdomTree,2.0,True,0.73,15.1,90
+DGRW,WisdomTree US Quality Div Growth,US_Div,WisdomTree,12.0,True,0.05,67.7,90
+SPY,SPDR S&P 500 ETF Trust,US_LC_Core,State Street,530.0,False,0.14,43817.1,10
+VOO,Vanguard S&P 500 ETF,US_LC_Core,Vanguard,460.0,False,0.15,5890.8,10
+IVV,iShares Core S&P 500 ETF,US_LC_Core,BlackRock,490.0,False,0.14,5772.9,10
+IWB,iShares Russell 1000 ETF,US_LC_Core,BlackRock,33.0,False,0.15,375.2,10
+SCHB,Schwab US Broad Market ETF,US_LC_Core,Schwab,27.0,False,0.16,277.6,10
+IJH,iShares Core S&P Mid-Cap ETF,US_MC,BlackRock,90.0,False,0.44,721.2,20
+VO,Vanguard Mid-Cap ETF,US_MC,Vanguard,61.0,False,0.58,230.0,20
+MDY,SPDR S&P MidCap 400 ETF,US_MC,State Street,20.0,False,0.42,544.5,20
+IJR,iShares Core S&P Small-Cap ETF,US_SC,BlackRock,80.0,False,0.63,598.7,25
+VB,Vanguard Small-Cap ETF,US_SC,Vanguard,54.0,False,0.49,177.8,25
+IWM,iShares Russell 2000 ETF,US_SC,BlackRock,65.0,False,0.31,8205.8,25
+SCHA,Schwab US Small-Cap ETF,US_SC,Schwab,15.0,False,0.5,95.5,25
